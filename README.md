@@ -1,48 +1,76 @@
-# Olá, eu sou Ibson Lima! 👋
-
-### Analista de Dados | Automação de Processos e Soluções com IA
-
-Sou profissional de tecnologia e trabalho conectando **dados, sistemas e Inteligência Artificial** para resolver problemas reais de negócio.
-
-Atuo com automação de processos, integração de APIs, sistemas CRM, bancos de dados e soluções de atendimento com IA.
-
-### 🚀 O que eu faço
-
-- **Dados:** consultas SQL, PostgreSQL, análise de indicadores e processamento de informações.
-- **Automações:** construção de fluxos com n8n, webhooks e integrações entre sistemas.
-- **Inteligência Artificial:** agentes conversacionais, automação de atendimento e soluções com IA generativa.
-- **Sistemas:** participação em projetos CRM, plataformas operacionais e aplicações web.
-- **Infraestrutura:** Linux, Docker, Portainer e ambientes de produção.
-
-### 🛠️ Tecnologias
-
-`SQL` `PostgreSQL` `n8n` `REST APIs` `Docker` `Linux` `Git` `GitHub` `JavaScript` `IA Generativa`
-
-### 📂 Projetos e estudos de caso
-
-**Automação de atendimento e validação de contatos**
-
-Implementação de processos para validação, organização e tratamento de contatos em operações digitais.
-
-**CRM e integração de sistemas financeiros**
-
-Participação no desenvolvimento e integração de plataformas para gestão de leads, acompanhamento comercial e processamento operacional.
-
-**Análise de dados comerciais**
-
-Estruturação de dados e indicadores para acompanhamento de operações e suporte às decisões de negócio.
-
-**Agentes de IA para empresas**
-
-Desenvolvimento de fluxos conversacionais e automações para qualificação de leads e atendimento.
-
-### 🎯 Meu foco
-
-Continuar evoluindo em análise de dados, Business Intelligence, automações e aplicações de Inteligência Artificial, sempre com foco em resultados práticos.
-
-### 📫 Vamos conversar?
-
-- LinkedIn: https://www.linkedin.com/in/ibson-lima
-- GitHub: https://github.com/ibsonlima
-
-**Tecnologia faz mais sentido quando resolve um problema de verdade.**
+<p align="center">
+  <img src="./assets/banner.svg" alt="ibson.lima — Automação, Dados e Soluções com IA" width="100%">
+</p>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/ibson-lima"><img src="https://img.shields.io/badge/LinkedIn-ibson--lima-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=8CFA00" alt="LinkedIn"></a>
+  <a href="https://ibsonlima.com.br"><img src="https://img.shields.io/badge/site-ibsonlima.com.br-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=8CFA00" alt="Site"></a>
+  <img src="https://img.shields.io/badge/Recife-PE-0D0D0D?style=for-the-badge&logo=googlemaps&logoColor=8CFA00" alt="Recife, PE">
+</p>
+ 
+```sql
+SELECT nome, cargo, empresa, foco
+FROM   profissionais
+WHERE  usuario = 'ibsonlima';
+ 
+-- nome     | Ibson Lima
+-- cargo    | Team Leader · Tecnologia, Automação e IA
+-- empresa  | Digicash (fintech de crédito consignado)
+-- foco     | transformar processo manual em sistema que roda sozinho
+```
+ 
+Lidero o time de tecnologia da Digicash e construo a infraestrutura que mantém a operação comercial de pé: pipelines de leads, agentes de IA no WhatsApp, integrações com parceiros financeiros e o CRM que o time usa todo dia.
+ 
+Meu trabalho fica entre dado, sistema e IA. Pego um processo que hoje depende de planilha e gente copiando informação, modelo os dados, automatizo o fluxo e coloco em produção com monitoramento.
+ 
+<!-- TODO: troque pelos seus números reais ou apague esta linha -->
+> **Em produção hoje:** XX mil leads processados por mês · XX workflows ativos · XX horas de trabalho manual eliminadas por semana
+ 
+## O que está rodando em produção
+ 
+| Sistema | O que resolve | Stack |
+|---|---|---|
+| **Pipeline de leads** | Recebe leads de campanhas (Meta, Google, TikTok), valida, deduplica e distribui para atendimento | Node.js · n8n · PostgreSQL · Redis |
+| **Agente SDR no WhatsApp** | Qualifica o lead em conversa e passa para o atendente humano no momento certo | n8n · LLMs · API WhatsApp |
+| **Supervisor de atendimento com IA** | Audita conversas contra critérios de qualidade e aponta desvios para a gestão | LLMs · PostgreSQL |
+| **Integrações financeiras** | Conecta o CRM às APIs de parceiros para consulta, simulação e validação de crédito | Node.js · TypeScript · REST |
+| **CRM da operação** | Gestão de leads, funil comercial e acompanhamento da equipe (projeto em dupla) | Next.js · FastAPI · PostgreSQL · Docker |
+| **Infraestrutura** | Servidores próprios com deploy em containers, SSL automático e rollback | Linux · Docker Swarm · Portainer · Traefik |
+ 
+## Stack
+ 
+**Dados e backend**
+<br>
+<img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=flat-square&logo=postgresql&logoColor=8CFA00" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/SQL-0D0D0D?style=flat-square&logo=databricks&logoColor=8CFA00" alt="SQL">
+<img src="https://img.shields.io/badge/Node.js-0D0D0D?style=flat-square&logo=nodedotjs&logoColor=8CFA00" alt="Node.js">
+<img src="https://img.shields.io/badge/TypeScript-0D0D0D?style=flat-square&logo=typescript&logoColor=8CFA00" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=8CFA00" alt="JavaScript">
+<img src="https://img.shields.io/badge/Redis-0D0D0D?style=flat-square&logo=redis&logoColor=8CFA00" alt="Redis">
+<img src="https://img.shields.io/badge/APIs_REST-0D0D0D?style=flat-square&logo=fastapi&logoColor=8CFA00" alt="APIs REST">
+ 
+**Automação e IA**
+<br>
+<img src="https://img.shields.io/badge/n8n-0D0D0D?style=flat-square&logo=n8n&logoColor=8CFA00" alt="n8n">
+<img src="https://img.shields.io/badge/IA_Generativa-0D0D0D?style=flat-square&logo=probot&logoColor=8CFA00" alt="IA Generativa">
+<img src="https://img.shields.io/badge/WhatsApp_API-0D0D0D?style=flat-square&logo=whatsapp&logoColor=8CFA00" alt="WhatsApp API">
+<img src="https://img.shields.io/badge/Webhooks-0D0D0D?style=flat-square&logo=webauthn&logoColor=8CFA00" alt="Webhooks">
+ 
+**Infraestrutura**
+<br>
+<img src="https://img.shields.io/badge/Docker-0D0D0D?style=flat-square&logo=docker&logoColor=8CFA00" alt="Docker">
+<img src="https://img.shields.io/badge/Linux-0D0D0D?style=flat-square&logo=linux&logoColor=8CFA00" alt="Linux">
+<img src="https://img.shields.io/badge/Portainer-0D0D0D?style=flat-square&logo=portainer&logoColor=8CFA00" alt="Portainer">
+<img src="https://img.shields.io/badge/Traefik-0D0D0D?style=flat-square&logo=traefikproxy&logoColor=8CFA00" alt="Traefik">
+<img src="https://img.shields.io/badge/Git-0D0D0D?style=flat-square&logo=git&logoColor=8CFA00" alt="Git">
+ 
+## Estudando agora
+ 
+SQL analítico (window functions, CTEs, modelagem para BI) · Power BI · Python para análise de dados
+ 
+## Contato
+ 
+Quer automatizar uma operação ou conversar sobre dados e IA aplicada? Me chama no [LinkedIn](https://www.linkedin.com/in/ibson-lima) ou pelo [site](https://ibsonlima.com.br).
+ 
+<p align="center"><sub><b>ibson<span>.</span>lima</b></sub></p>
+ 
