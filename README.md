@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://ibson-lime.vercel.app/assets/banner.svg" alt="Ibson Lima — Analista de Dados | Criador de Soluções com IA" width="100%">
+<img src="https://ibson-lime.vercel.app/assets/banner.svg?v=2" alt="Ibson Lima — Analista de Dados | Criador de Soluções com IA" width="100%">
  
 **Dados · Automação de Processos · Integração de Sistemas**
  
@@ -50,39 +50,27 @@ Projetos corporativos são apresentados apenas em nível conceitual, preservando
  
 ### Dados e análise
  
-<img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=flat-square&logo=postgresql&logoColor=8CFA00" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/SQL-0D0D0D?style=flat-square&logo=databricks&logoColor=8CFA00" alt="SQL">
-<img src="https://img.shields.io/badge/Excel-0D0D0D?style=flat-square&logo=files&logoColor=8CFA00" alt="Excel">
-<img src="https://img.shields.io/badge/pgvector-0D0D0D?style=flat-square&logo=postgresql&logoColor=8CFA00" alt="pgvector">
+<p>
+<img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=flat-square&logo=postgresql&logoColor=8CFA00" alt="PostgreSQL"> <img src="https://img.shields.io/badge/SQL-0D0D0D?style=flat-square&logo=databricks&logoColor=8CFA00" alt="SQL"> <img src="https://img.shields.io/badge/Excel-0D0D0D?style=flat-square&logo=files&logoColor=8CFA00" alt="Excel"> <img src="https://img.shields.io/badge/pgvector-0D0D0D?style=flat-square&logo=postgresql&logoColor=8CFA00" alt="pgvector">
+</p>
  
 ### Automação e Inteligência Artificial
  
-<img src="https://img.shields.io/badge/n8n-0D0D0D?style=flat-square&logo=n8n&logoColor=8CFA00" alt="n8n">
-<img src="https://img.shields.io/badge/OpenAI-0D0D0D?style=flat-square&logo=chatbot&logoColor=8CFA00" alt="OpenAI">
-<img src="https://img.shields.io/badge/Claude-0D0D0D?style=flat-square&logo=anthropic&logoColor=8CFA00" alt="Claude">
-<img src="https://img.shields.io/badge/IA%20Generativa-0D0D0D?style=flat-square&logo=probot&logoColor=8CFA00" alt="IA Generativa">
-<img src="https://img.shields.io/badge/WhatsApp%20API-0D0D0D?style=flat-square&logo=whatsapp&logoColor=8CFA00" alt="WhatsApp API">
-<img src="https://img.shields.io/badge/Webhooks-0D0D0D?style=flat-square&logo=rss&logoColor=8CFA00" alt="Webhooks">
-<img src="https://img.shields.io/badge/APIs%20REST-0D0D0D?style=flat-square&logo=fastapi&logoColor=8CFA00" alt="APIs REST">
+<p>
+<img src="https://img.shields.io/badge/n8n-0D0D0D?style=flat-square&logo=n8n&logoColor=8CFA00" alt="n8n"> <img src="https://img.shields.io/badge/OpenAI-0D0D0D?style=flat-square&logo=chatbot&logoColor=8CFA00" alt="OpenAI"> <img src="https://img.shields.io/badge/Claude-0D0D0D?style=flat-square&logo=anthropic&logoColor=8CFA00" alt="Claude"> <img src="https://img.shields.io/badge/IA%20Generativa-0D0D0D?style=flat-square&logo=probot&logoColor=8CFA00" alt="IA Generativa"> <img src="https://img.shields.io/badge/WhatsApp%20API-0D0D0D?style=flat-square&logo=whatsapp&logoColor=8CFA00" alt="WhatsApp API"> <img src="https://img.shields.io/badge/Webhooks-0D0D0D?style=flat-square&logo=rss&logoColor=8CFA00" alt="Webhooks"> <img src="https://img.shields.io/badge/APIs%20REST-0D0D0D?style=flat-square&logo=fastapi&logoColor=8CFA00" alt="APIs REST">
+</p>
  
 ### Desenvolvimento e tecnologias utilizadas em projetos
  
-<img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=8CFA00" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-0D0D0D?style=flat-square&logo=typescript&logoColor=8CFA00" alt="TypeScript">
-<img src="https://img.shields.io/badge/Node.js-0D0D0D?style=flat-square&logo=nodedotjs&logoColor=8CFA00" alt="Node.js">
-<img src="https://img.shields.io/badge/Next.js-0D0D0D?style=flat-square&logo=nextdotjs&logoColor=8CFA00" alt="Next.js">
-<img src="https://img.shields.io/badge/FastAPI-0D0D0D?style=flat-square&logo=fastapi&logoColor=8CFA00" alt="FastAPI">
-<img src="https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=8CFA00" alt="Python">
+<p>
+<img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=8CFA00" alt="JavaScript"> <img src="https://img.shields.io/badge/TypeScript-0D0D0D?style=flat-square&logo=typescript&logoColor=8CFA00" alt="TypeScript"> <img src="https://img.shields.io/badge/Node.js-0D0D0D?style=flat-square&logo=nodedotjs&logoColor=8CFA00" alt="Node.js"> <img src="https://img.shields.io/badge/Next.js-0D0D0D?style=flat-square&logo=nextdotjs&logoColor=8CFA00" alt="Next.js"> <img src="https://img.shields.io/badge/FastAPI-0D0D0D?style=flat-square&logo=fastapi&logoColor=8CFA00" alt="FastAPI"> <img src="https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=8CFA00" alt="Python">
+</p>
  
 ### Infraestrutura e ferramentas
  
-<img src="https://img.shields.io/badge/Docker-0D0D0D?style=flat-square&logo=docker&logoColor=8CFA00" alt="Docker">
-<img src="https://img.shields.io/badge/Linux-0D0D0D?style=flat-square&logo=linux&logoColor=8CFA00" alt="Linux">
-<img src="https://img.shields.io/badge/Portainer-0D0D0D?style=flat-square&logo=portainer&logoColor=8CFA00" alt="Portainer">
-<img src="https://img.shields.io/badge/Caddy-0D0D0D?style=flat-square&logo=caddy&logoColor=8CFA00" alt="Caddy">
-<img src="https://img.shields.io/badge/Cloudflare-0D0D0D?style=flat-square&logo=cloudflare&logoColor=8CFA00" alt="Cloudflare">
-<img src="https://img.shields.io/badge/Git-0D0D0D?style=flat-square&logo=git&logoColor=8CFA00" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-0D0D0D?style=flat-square&logo=github&logoColor=8CFA00" alt="GitHub">
+<p>
+<img src="https://img.shields.io/badge/Docker-0D0D0D?style=flat-square&logo=docker&logoColor=8CFA00" alt="Docker"> <img src="https://img.shields.io/badge/Linux-0D0D0D?style=flat-square&logo=linux&logoColor=8CFA00" alt="Linux"> <img src="https://img.shields.io/badge/Portainer-0D0D0D?style=flat-square&logo=portainer&logoColor=8CFA00" alt="Portainer"> <img src="https://img.shields.io/badge/Caddy-0D0D0D?style=flat-square&logo=caddy&logoColor=8CFA00" alt="Caddy"> <img src="https://img.shields.io/badge/Cloudflare-0D0D0D?style=flat-square&logo=cloudflare&logoColor=8CFA00" alt="Cloudflare"> <img src="https://img.shields.io/badge/Git-0D0D0D?style=flat-square&logo=git&logoColor=8CFA00" alt="Git"> <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=flat-square&logo=github&logoColor=8CFA00" alt="GitHub">
+</p>
  
 ## `04 / Em evolução`
  
